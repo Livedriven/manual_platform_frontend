@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    // Ambiente e Alvo
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["vite-plugin-pwa/client"],
+
+    // Módulos (Configuração recomendada para Bundlers / Vite)
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "allowArbitraryExtensions": true,
+    "resolveJsonModule": true,
+
+    // Emissão (O Vite faz o build, então o tsc só checa tipos)
+    "noEmit": true,
+
+    // React JSX
+    "jsx": "react-jsx",
+
+    // Checagem Estrita e Boas Práticas
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
