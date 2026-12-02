@@ -1,0 +1,1 @@
+# manual_platform_frontend
