@@ -18,6 +18,7 @@
   "type": "module",
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "@types/animejs": "^3.1.13",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
@@ -27,11 +28,13 @@
     "vite-plugin-pwa": "^2.0.0"
   },
   "dependencies": {
+    "animejs": "^3.2.2",
     "dexie": "^4.4.7",
     "dexie-react-hooks": "^4.4.0",
     "ollama": "^0.6.4",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0"
   },
   "bugs": {
     "url": "https://github.com/Livedriven/manual_platform_frontend/issues"

@@ -3,7 +3,7 @@
     // Ambiente e Alvo
     "target": "ES2022",
     "lib": ["ES2023", "DOM", "DOM.Iterable"],
-    "types": ["vite-plugin-pwa/client"],
+    "types": ["vite-plugin-pwa/client","animejs"],
 
     // Módulos (Configuração recomendada para Bundlers / Vite)
     "module": "esnext",

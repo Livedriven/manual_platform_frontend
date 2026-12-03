@@ -1,33 +1,29 @@
-import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
-import { VitePWA } from "vite-plugin-pwa";
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: "autoUpdate",
-      includeAssets: ["favicon.ico", "apple-touch-icon.png"],
+      registerType: 'autoUpdate',
+      includeAssets: ['icon.svg'],
       manifest: {
-        name: "Ollama Local Chat",
-        short_name: "OllamaChat",
+        name: 'EcoCaixas — Manual Interativo 31L',
+        short_name: 'Manual 31L',
         description:
-          "Interface local para modelos Ollama com histórico offline",
-        theme_color: "#09090b",
-        background_color: "#09090b",
-        display: "standalone",
+          'Manual offline-first com animações técnicas, checklist crítico e assistente NBR 8160',
+        theme_color: '#1F4D2B',
+        background_color: '#FFFFFF',
+        display: 'standalone',
         icons: [
           {
-            src: "pwa-192x192.png",
-            sizes: "192x192",
-            type: "image/png",
-          },
-          {
-            src: "pwa-512x512.png",
-            sizes: "512x512",
-            type: "image/png",
+            src: 'icon.svg',
+            sizes: 'any',
+            type: 'image/svg+xml',
+            purpose: 'any maskable',
           },
         ],
       },
