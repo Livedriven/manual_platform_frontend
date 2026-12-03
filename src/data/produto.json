@@ -1,0 +1,168 @@
+{
+  "produtoId": "caixa-gordura-31l",
+  "nome": "Caixa Sifonada de Gordura/Sabão 31L",
+  "modelo": "Ecocaixas Pré-Moldada CGS 31L (20 × 50 × 53 cm)",
+  "imagensReferencia": [
+    {
+      "id": "dimensoes-externas",
+      "titulo": "Dimensões externas e conexões — Caixa Pré-Moldada 31L (20 × 50 × 53 cm)",
+      "url": "/imagens/image.png"
+    },
+    {
+      "id": "planta-implantacao",
+      "titulo": "Planta baixa de implantação residencial (até 2 pias/tanques antes da CI)",
+      "url": "/imagens/planta-implantacao-31l.png"
+    },
+    {
+      "id": "corte-septo-20cm",
+      "titulo": "Corte longitudinal — Separação trifásica e fecho hídrico de 20 cm",
+      "url": "/imagens/corte-septo-sifonado.png"
+    }
+  ],
+  "normas": {
+    "codigo": "ABNT NBR 8160:1999 (CGS 31L) / Padrão Concessionárias (COPASA, CAESB, SANEPAR, CASAN)",
+    "especificacoes": [
+      "Enquadramento normativo: Caixa de Gordura Simples (CGS) com volume útil de retenção de 31 litros, dimensionada para atender no máximo 1 a 2 cozinhas (ou 1 pia de cozinha + 1 tanque de lavar roupa).",
+      "Equivalência geométrica: a NBR 8160 referencia cilindro de 40 cm (0,40 m) de diâmetro interno e 20 cm de parte submersa do septo (~0,25 m de altura molhada = 31 L). O modelo prismático pré-moldado Ecocaixas mede 20 × 50 × 53 cm externos, mantendo os 31 L úteis e ampliando o percurso horizontal (50 cm) para maior tempo de detenção hidráulica na flotação de gorduras e decantação de sabão.",
+      "Instalação enterrada (subterrânea): escavar vala mínima de 30 × 60 cm (folga lateral de 5 cm) e profundidade de 58 a 60 cm (53 cm da altura da caixa + 5 a 7 cm de lastro), reaterrando lateralmente em camadas compactadas até deixar a tampa nivelada ao piso acabado.",
+      "Carga total em operação: peça pré-moldada de 85 kg + 31 litros de água = aproximadamente 116 kg apoiados sobre base nivelada.",
+      "Posição na rede predial: Pia / Tanque -> Caixa Sifonada de Gordura/Sabão 31L -> Caixa de Inspeção (CI) -> Rede Pública ou Fossa Séptica (nunca instalar após a fossa séptica).",
+      "Localização: área externa de fácil acesso e boa ventilação, próxima aos pontos geradores (cozinha/tanque), fora de áreas de preparo ou estoque de alimentos.",
+      "Diâmetros das tubulações: entradas DN 50 (ramal individual de pia/tanque) ou DN 75 (ramal composto) nos pré-furos superiores; saída mínima DN 75 pela NBR 8160, sendo padrão DN 100 nos pré-moldados de concreto para interligação direta à Caixa de Inspeção.",
+      "Cotas hidráulicas e declividade: fundo da caixa obrigatoriamente nivelado em 0°; cota da tubulação de entrada (H2) acima da cota de saída (H) para impedir refluxo/empoçamento; declividade mínima de 2% (2 cm/m) para tubos até DN 75 e 1% (1 cm/m) para saída DN 100.",
+      "Separação trifásica e fecho hídrico: equipamento puramente físico (sem filtros mecânicos). Separa por gravidade gordura/espuma no topo, água clarificada no meio e sólidos decantados no fundo. Possui septo sifonado fixo submerso com mínimo de 20 cm abaixo da geratriz inferior do tubo de saída para captar apenas a zona intermediária e bloquear gases e insetos.",
+      "Ativação obrigatória com água limpa: antes do primeiro uso (e antes do reaterro) e imediatamente após cada limpeza, preencher completamente os 31 litros com água limpa para ativar e restabelecer o selo hídrico de 20 cm.",
+      "Limpeza periódica e descarte: realizar limpeza a cada 3 a 6 meses (1 cozinha) ou a cada 2 a 3 meses (uso compartilhado de 2 pias/tanques), sempre antes de a camada de gordura e sólidos atingir 25% da altura útil. Roteiro: (1) interromper o fluxo; (2) remover a tampa; (3) retirar a crosta superficial e o lodo do fundo com pá/concha e descartar no lixo comum/rejeito; (4) fechar a tampa e repor água limpa."
+    ],
+    "restricoes": [
+      "PROIBIDO lançar esgoto primário / sanitário (vasos e bacias sanitárias) na caixa de gordura.",
+      "PROIBIDO conectar águas pluviais (calhas de telhado, ralos de quintal) ou máquina de lavar roupa de alta vazão, pois o pico de vazão arrasta a crosta de gordura através do septo de 20 cm.",
+      "PROIBIDO despejar soda cáustica ou água fervente na pia: esses produtos derretem e emulsionam a gordura retida na câmara de 31L, fazendo com que atravesse o fecho hídrico e volte a solidificar na tubulação enterrada à frente.",
+      "PROIBIDO substituir a Caixa de Gordura 31L por caixa sifonada comum de banheiro (15 cm ou 30 cm).",
+      "PROIBIDO instalar a caixa após a fossa séptica ou dentro de áreas de preparo/estoque de alimentos.",
+      "PROIBIDO inserir telas, esponjas ou filtros mecânicos dentro da câmara.",
+      "PROIBIDO chumbar, cimentar, lacrar a tampa ou cobrir a caixa com terra, piso contínuo ou qualquer material que impeça inspeção e limpeza periódica.",
+      "PROIBIDO descartar a crosta de gordura ou o lodo retirados na limpeza dentro da rede de esgoto (descartar somente como resíduo sólido / lixo comum).",
+      "PROIBIDO tráfego de veículos pesados sobre a tampa padrão sem reforço estrutural específico.",
+      "ESCALONAMENTO TÉCNICO OBRIGATÓRIO (escalonarTecnico: true): acionar suporte técnico se o usuário relatar mais de 2 cozinhas/pontos (exige Caixa Dupla CGD de 120 L), uso comercial/restaurante (exige Caixa Especial calculada por V = 2N + 20), passagem de veículos sobre a tampa, trincas na peça pré-moldada ou qualquer adaptação fora da ABNT NBR 8160."
+    ],
+    "whatsappSuporte": "5531988953637"
+  },
+  "etapas": [
+    {
+      "id": "etapa-1-base",
+      "ordem": 1,
+      "titulo": "Escavação da Vala, Base Nivelada e Descida da Caixa",
+      "descricao": "Em área externa ventilada e de fácil acesso (sempre antes da Caixa de Inspeção), escave a vala subterrânea com no mínimo 30 × 60 cm (folga de 5 cm ao redor da peça de 20 × 50 cm) e profundidade de 58 a 60 cm para que a tampa fique rente ao piso acabado. Remova pedras e pontas do fundo, execute o lastro nivelado em 0° para suportar ~116 kg em operação e desça a caixa de 85 kg com segurança até assentar no fundo da vala.",
+      "animacaoId": "base-nivelamento",
+      "imagemUrl": "/imagens/gabarito-vala-lastro.png",
+      "checklist": [
+        {
+          "id": "e1-vala-subterranea",
+          "texto": "Vala subterrânea escavada com dimensões mínimas de 30 × 60 cm e profundidade de 58 a 60 cm (53 cm da caixa + 5 a 7 cm de lastro), sem pedras ou raízes no fundo.",
+          "critico": true
+        },
+        {
+          "id": "e1-suporte-116kg",
+          "texto": "Solo compactado ou lastro de concreto executado no fundo da vala com capacidade para suportar ~116 kg em operação (85 kg da peça + 31 kg de água).",
+          "critico": true
+        },
+        {
+          "id": "e1-nivel-0-graus",
+          "texto": "Fundo da vala obrigatoriamente nivelado em 0° (conferido com nível de bolha) para preservar o fecho hídrico de 20 cm do septo.",
+          "critico": true
+        },
+        {
+          "id": "e1-descida-caixa-vala",
+          "texto": "Caixa pré-moldada de 85 kg descida e posicionada no fundo da vala (em dupla ou com equipamento de elevação), com a saída voltada para a Caixa de Inspeção.",
+          "critico": true
+        }
+      ]
+    },
+    {
+      "id": "etapa-2-tubulacoes",
+      "ordem": 2,
+      "titulo": "Conexão e Declividade das Tubulações",
+      "descricao": "Abra apenas os pré-furos necessários (máximo 2 pontos: até 2 cozinhas, ou 1 pia + 1 tanque) e faça o encaixe reto (axial, não giratório) dos tubos DN 50 ou DN 75 — utilize joelho/curva PVC antes da caixa caso precise ajustar a direção do ramal. Nunca ligue esgoto sanitário, água pluvial ou máquina de lavar de alta vazão. Garanta que a entrada (H2) fique em cota superior à saída (H) e interligue a saída (mínimo DN 75; padrão DN 100) rumo à Caixa de Inspeção (CI) com declividade mínima normativa e vedação estanque.",
+      "animacaoId": "tubulacoes-fluxo",
+      "imagemUrl": "/imagens/detalhe-pre-furos.png",
+      "checklist": [
+        {
+          "id": "e2-limite-2-pontos",
+          "texto": "Conectados no máximo 2 pontos (pia de cozinha e/ou tanque) nas entradas DN 50 ou DN 75 — sem esgoto sanitário, água pluvial ou máquina de lavar de alta vazão.",
+          "critico": true
+        },
+        {
+          "id": "e2-cota-h2-acima-h",
+          "texto": "Cota da tubulação de entrada (H2) posicionada acima da cota de saída (H) para evitar refluxo ou empoçamento no ramal.",
+          "critico": true
+        },
+        {
+          "id": "e2-declividade-saida",
+          "texto": "Saída direcionada à Caixa de Inspeção (CI) com declividade mínima confirmada: 1% (1 cm/m) para DN 100 ou 2% (2 cm/m) para DN 75.",
+          "critico": true
+        },
+        {
+          "id": "e2-vedacao-estanque",
+          "texto": "Encaixe reto (axial) executado nos pré-furos e contorno totalmente vedado de forma estanque com argamassa polimérica ou vedante flexível.",
+          "critico": true
+        }
+      ]
+    },
+    {
+      "id": "etapa-3-selo-hidrico",
+      "ordem": 3,
+      "titulo": "Teste Estanque e Selo Hídrico (31L)",
+      "descricao": "Com a caixa já posicionada na vala e antes de iniciar o reaterro lateral, verifique que o interior está livre de telas, esponjas ou filtros improvisados. Encha completamente a caixa com 31 litros de água limpa até atingir o nível da saída, ativando o septo sifonado de 20 cm e validando a estanqueidade das paredes e juntas enterradas.",
+      "animacaoId": "selo-hidrico-31l",
+      "imagemUrl": "/imagens/corte-septo-sifonado.png",
+      "checklist": [
+        {
+          "id": "e3-sem-filtros-internos",
+          "texto": "Câmara interna livre de telas, esponjas ou filtros mecânicos, com septo sifonado fixo de 20 cm íntegro abaixo da geratriz inferior da saída.",
+          "critico": false
+        },
+        {
+          "id": "e3-enchimento-31l",
+          "texto": "Caixa totalmente preenchida com 31 litros de água limpa antes do reaterro para ativar o selo hídrico de 20 cm.",
+          "critico": true
+        },
+        {
+          "id": "e3-teste-estanqueidade",
+          "texto": "Teste estanque aprovado na vala: nível d'água estável por 5 minutos, sem vazamentos nas paredes da peça ou nas conexões.",
+          "critico": true
+        }
+      ]
+    },
+    {
+      "id": "etapa-4-tampa-acabamento",
+      "ordem": 4,
+      "titulo": "Reaterro Lateral, Tampa e Manutenção",
+      "descricao": "Execute o reaterro lateral da vala preenchendo a folga ao redor do corpo enterrado com solo selecionado ou areia em camadas compactadas manualmente sem golpear as paredes de concreto, deixando a face superior nivelada ao piso acabado. Assente a tampa removível para vedar odores sem chumbá-la ou cobri-la com terra/piso, mantendo o local livre de veículos pesados.",
+      "animacaoId": "tampa-inspecao",
+      "imagemUrl": "/imagens/acabamento-tampa-inspecao.png",
+      "checklist": [
+        {
+          "id": "e4-reaterro-lateral",
+          "texto": "Reaterro lateral executado ao redor da caixa enterrada em camadas compactadas manualmente sem golpear o concreto, deixando a borda superior rente ao nível do piso.",
+          "critico": true
+        },
+        {
+          "id": "e4-tampa-nao-chumbada",
+          "texto": "Tampa removível bem assentada para vedar odores, porém NÃO chumbada, cimentada, lacrada ou coberta por terra ou piso contínuo.",
+          "critico": true
+        },
+        {
+          "id": "e4-sem-trafego-veiculos",
+          "texto": "Local sem passagem ou estacionamento de veículos pesados sobre a tampa padrão sem reforço.",
+          "critico": true
+        },
+        {
+          "id": "e4-orientacao-operacao",
+          "texto": "Usuário orientado sobre limpeza periódica (máx. 25% da altura útil), descarte no lixo comum, reposição de água limpa pós-limpeza e proibição de soda cáustica e água fervente.",
+          "critico": false
+        }
+      ]
+    }
+  ]
+}
