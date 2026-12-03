@@ -1,1 +1,236 @@
 @import "tailwindcss";
+
+/* ==========================================================================
+ * Tokens do Design System Ecocaixas
+ * ========================================================================== */
+:root {
+  --eco-primary: #1f4d2b;
+  --eco-primary-container: #e8f3e8;
+  --eco-secondary: #2d7a3e;
+  --eco-secondary-container: #dde5da;
+  --eco-surface: #ffffff;
+  --eco-surface-container: #f2f2f2;
+  --eco-surface-container-high: #e2e2e2;
+  --eco-outline: #767777;
+  --eco-outline-variant: #c6c6c7;
+  --eco-warning: #e8890c;
+  --eco-warning-container: #fff3e0;
+  --eco-error: #b33a3a;
+  --eco-error-container: #ffedea;
+}
+
+@layer base {
+  body {
+    font-family: 'Lato', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--eco-surface);
+    color: #1f2421;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-heading {
+    font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+/* ==========================================================================
+ * Animações CSS puras para complementar o Anime.js nas peças e interface
+ * ========================================================================== */
+
+/* Fluxo contínuo dentro das tubulações PVC (tracejado direcional) */
+@keyframes eco-pipe-dash {
+  from {
+    stroke-dashoffset: 32;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.eco-pipe-stream {
+  stroke-dasharray: 8 8;
+  animation: eco-pipe-dash 1.15s linear infinite;
+}
+
+/* Ondulação suave da lâmina d'água (31L / selo hídrico) */
+@keyframes eco-water-wave {
+  0%,
+  100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  50% {
+    transform: translateX(-8px) translateY(1.2px);
+  }
+}
+
+.eco-water-surface {
+  animation: eco-water-wave 3.2s ease-in-out infinite;
+}
+
+/* Bolhas microscópicas subindo no selo hídrico ativo */
+@keyframes eco-bubble-rise {
+  0% {
+    transform: translateY(14px) scale(0.7);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(-28px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.eco-bubble-1 {
+  animation: eco-bubble-rise 2.8s ease-in infinite;
+}
+
+.eco-bubble-2 {
+  animation: eco-bubble-rise 3.4s ease-in 1.1s infinite;
+}
+
+.eco-bubble-3 {
+  animation: eco-bubble-rise 2.5s ease-in 0.6s infinite;
+}
+
+/* Pulso verde nas juntas estanques e anéis poliméricos */
+@keyframes eco-seal-beacon {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.eco-seal-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eco-seal-beacon 2.1s ease-out infinite;
+}
+
+/* Brilho pulsante suave na bolha de nível 0° */
+@keyframes eco-level-pulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(45, 122, 62, 0));
+  }
+  50% {
+    filter: drop-shadow(0 0 6px rgba(45, 122, 62, 0.55));
+  }
+}
+
+.eco-level-glow {
+  animation: eco-level-pulse 1.8s ease-in-out infinite;
+}
+
+/* Indicação visual na pega central da tampa removível (nunca chumbada) */
+@keyframes eco-lid-hint {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+.eco-handle-float {
+  animation: eco-lid-hint 2.2s ease-in-out infinite;
+}
+
+/* Setas verticais de assentamento na vala (etapa 1) */
+@keyframes eco-arrow-guide {
+  0%,
+  100% {
+    transform: translateY(-3px);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(3px);
+    opacity: 1;
+  }
+}
+
+.eco-guide-arrow {
+  animation: eco-arrow-guide 1.6s ease-in-out infinite;
+}
+
+/* Flutuação suave para o botão/ícone flutuante de ajuda */
+@keyframes eco-fab-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+    box-shadow: 0 10px 25px -5px rgba(31, 77, 43, 0.35);
+  }
+  50% {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 30px -6px rgba(31, 77, 43, 0.45);
+  }
+}
+
+.eco-fab-floating {
+  animation: eco-fab-float 3.4s ease-in-out infinite;
+}
+
+/* Entrada suave dos cards e mensagens do chat */
+@keyframes eco-slide-up-fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.eco-enter {
+  animation: eco-slide-up-fade 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Alerta sutil de trava crítica ao clicar ou bloquear */
+@keyframes eco-lock-nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-4px);
+  }
+  40% {
+    transform: translateX(4px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+.eco-lock-shake {
+  animation: eco-lock-nudge 0.4s ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eco-pipe-stream,
+  .eco-water-surface,
+  .eco-bubble-1,
+  .eco-bubble-2,
+  .eco-bubble-3,
+  .eco-seal-ring,
+  .eco-level-glow,
+  .eco-handle-float,
+  .eco-guide-arrow,
+  .eco-fab-floating,
+  .eco-enter,
+  .eco-lock-shake {
+    animation: none !important;
+  }
+}
