@@ -36,10 +36,6 @@ function getOllamaModel(): string {
 function criarClienteOllama(): Ollama {
   return new Ollama({
     host: getOllamaUrl(),
-    headers: {
-      // Evita página intermediária de aviso ao usar túnel ngrok em testes
-      'ngrok-skip-browser-warning': 'true',
-    },
   });
 }
 
